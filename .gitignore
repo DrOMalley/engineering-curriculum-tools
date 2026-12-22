@@ -1,0 +1,5 @@
+/curriculum-data/
+/generated/
+/resources/
+__pycache__/
+*.py[cod]

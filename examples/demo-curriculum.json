@@ -1,0 +1,238 @@
+{
+  "schema_version": 14,
+  "outcomes": [
+    {
+      "number": 1,
+      "name": "Solve",
+      "full_description": "an ability to identify, formulate, and solve complex engineering problems by applying principles of engineering, science, and mathematics"
+    },
+    {
+      "number": 2,
+      "name": "Design",
+      "full_description": "an ability to apply engineering design to produce solutions that meet specified needs with consideration of public health, safety, and welfare, as well as global, cultural, social, environmental, and economic factors"
+    },
+    {
+      "number": 3,
+      "name": "Communication",
+      "full_description": "an ability to communicate effectively with a range of audiences"
+    },
+    {
+      "number": 4,
+      "name": "Ethics",
+      "full_description": "an ability to recognize ethical and professional responsibilities in engineering situations and make informed judgments, which must consider the impact of engineering solutions in global, economic, environmental, and societal contexts"
+    },
+    {
+      "number": 5,
+      "name": "Team",
+      "full_description": "an ability to function effectively on a team whose members together provide leadership, create a collaborative and inclusive environment, establish goals, plan tasks, and meet objectives"
+    },
+    {
+      "number": 6,
+      "name": "Data",
+      "full_description": "an ability to develop and conduct appropriate experimentation, analyze and interpret data, and use engineering judgment to draw conclusions"
+    },
+    {
+      "number": 7,
+      "name": "Knowledge",
+      "full_description": "an ability to acquire and apply new knowledge as needed, using appropriate learning strategies."
+    }
+  ],
+  "courses": {
+    "ENGR-9900": {
+      "department": "Engineering",
+      "title": "Fictional Shared Engineering Fundamentals",
+      "outcomes": [1, 3, 5],
+      "section_enrollments": [
+        {
+          "term": "2025FA",
+          "section_active_students": 24
+        },
+        {
+          "term": "2026SP",
+          "section_active_students": 27
+        }
+      ],
+      "credits": 3,
+      "assessment_entries": [
+        {
+          "program_id": "MENG",
+          "assessments": {
+            "S1": [1]
+          }
+        },
+        {
+          "program_id": "CVEG",
+          "assessments": {
+            "S1": [1]
+          }
+        }
+      ],
+      "tbl5-1_credit_category": "engineering_topics",
+      "tbl5-1_significant_design": false
+    },
+    "MENG-9901": {
+      "department": "Engineering",
+      "title": "Fictional Mechanical Design Studio",
+      "outcomes": [2, 4, 5],
+      "section_enrollments": [
+        {
+          "term": "2025SP",
+          "section_active_students": 12
+        },
+        {
+          "term": "2026SP",
+          "section_active_students": 14
+        }
+      ],
+      "credits": 3,
+      "assessment_entries": [
+        {
+          "program_id": "MENG",
+          "assessments": {
+            "S2": [2, 5]
+          }
+        }
+      ],
+      "tbl5-1_credit_category": "engineering_topics",
+      "tbl5-1_significant_design": true
+    },
+    "MENG-9902": {
+      "department": "Engineering",
+      "title": "Fictional Mechanical Measurements Elective",
+      "outcomes": [1, 6, 7],
+      "section_enrollments": [
+        {
+          "term": "2025FA",
+          "section_active_students": 8
+        },
+        {
+          "term": "2026FA",
+          "section_active_students": 10
+        }
+      ],
+      "credits": 3,
+      "assessment_entries": [
+        {
+          "program_id": "MENG",
+          "assessments": {
+            "S3": [6]
+          }
+        }
+      ],
+      "tbl5-1_credit_category": "engineering_topics",
+      "tbl5-1_significant_design": false
+    },
+    "CIVL-9901": {
+      "department": "Engineering",
+      "title": "Fictional Civil Infrastructure Design",
+      "outcomes": [2, 3, 6],
+      "section_enrollments": [
+        {
+          "term": "2025FA",
+          "section_active_students": 18
+        },
+        {
+          "term": "2026SP",
+          "section_active_students": 20
+        }
+      ],
+      "credits": 4,
+      "assessment_entries": [
+        {
+          "program_id": "CVEG",
+          "assessments": {
+            "S2": [2]
+          }
+        }
+      ],
+      "tbl5-1_credit_category": "engineering_topics",
+      "tbl5-1_significant_design": true
+    },
+    "CIVL-9902": {
+      "department": "Engineering",
+      "title": "Fictional Environmental Measurements Lab",
+      "outcomes": [1, 3, 6, 7],
+      "section_enrollments": [
+        {
+          "term": "2025SP",
+          "section_active_students": 15
+        },
+        {
+          "term": "2026SP",
+          "section_active_students": 16
+        }
+      ],
+      "credits": 2,
+      "assessment_entries": [
+        {
+          "program_id": "CVEG",
+          "assessments": {
+            "S3": [6]
+          }
+        }
+      ],
+      "tbl5-1_credit_category": "engineering_topics",
+      "tbl5-1_significant_design": false
+    }
+  },
+  "programs": {
+    "MENG": {
+      "name": "Mechanical Engineering",
+      "degree": "B.S. in Mechanical Engineering",
+      "map_courses": [
+        "ENGR-9900",
+        "MENG-9901",
+        "MENG-9902"
+      ],
+      "table_5_1": {
+        "courses": [
+          {
+            "course_id": "ENGR-9900",
+            "semester": 1,
+            "type": "R"
+          },
+          {
+            "course_id": "MENG-9901",
+            "semester": 4,
+            "type": "R"
+          },
+          {
+            "course_id": "MENG-9902",
+            "semester": 6,
+            "type": "E"
+          }
+        ],
+        "footnotes": []
+      }
+    },
+    "CVEG": {
+      "name": "Civil Engineering",
+      "degree": "B.S. in Civil Engineering",
+      "map_courses": [
+        "ENGR-9900",
+        "CIVL-9901",
+        "CIVL-9902"
+      ],
+      "table_5_1": {
+        "courses": [
+          {
+            "course_id": "ENGR-9900",
+            "semester": 1,
+            "type": "R"
+          },
+          {
+            "course_id": "CIVL-9901",
+            "semester": 4,
+            "type": "R"
+          },
+          {
+            "course_id": "CIVL-9902",
+            "semester": 6,
+            "type": "R"
+          }
+        ],
+        "footnotes": []
+      }
+    }
+  }
+}
