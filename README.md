@@ -68,6 +68,38 @@ an output directory. By default, they read `curriculum-data/curriculum.json` and
   Open a file in a browser, select and copy its table, and paste it into Word.
   Course credits, categories, and placements determine the calculated totals.
 
+## Assessment project report
+
+`asmt_proj_generate.py` compares the assessment-cycle entries in the curriculum
+with the courses offered in a requested term, then writes an HTML report
+containing the existing projects, missing projects, and SQL insert statements. It reads
+the Access database without modifying it. The script requires `pyodbc` and a
+Microsoft Access ODBC driver compatible with the installed Python version:
+
+```powershell
+python -m pip install pyodbc
+python asmt_proj_generate.py 2608
+```
+
+The assessment cycle is inferred from the academic year: Fall 2026/Spring 2027
+is S3, Fall 2027/Spring 2028 is S1, and Fall 2028/Spring 2029 is S2; the cycle
+then repeats. Use `--assessment-year S1`, `S2`, or `S3` to override the inferred
+cycle.
+
+The term code must be four digits and end in `08` (fall) or `01` (spring). The
+default database is `~/scratch/engineering student database LOCAL.accdb`;
+`--database`, `--data`, and `--output` can override the database, curriculum
+JSON, and report path. The default report is
+`generated/asmt_proj_generate.html`. Only courses listed in `[Enrollments]` for
+the requested term are considered. Separate outcomes in the selected
+assessment cycle remain separate projects, including multiple outcomes in one
+course and term. When the same course/outcome has two entries in that cycle,
+one project is expected per term. Instructor
+emails from `[Course Times_FA26]` are included for reference; the database
+`Owner` field uses the email part before `@`. Review the generated SQL and
+project IDs before running them. Each generated `INSERT` statement must be
+entered and run separately in Access SQL View.
+
 ## Simple Syllabus outcome import
 
 `simple_syllabus_abet_outcomes.py` creates an import workbook and HTML review
